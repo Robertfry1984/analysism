@@ -1,0 +1,4 @@
+build
+isort
+pyright
+ruff

@@ -1,0 +1,23 @@
+{
+  "C:\\Users\\Robbo\\test": {
+    "uuid": "13cc08f7-10ab-4ca8-9f9c-c38377ffe2e0",
+    "title": "test",
+    "words": 19,
+    "chars": 99,
+    "time": 1761912655
+  },
+  "C:\\Users\\Robbo\\test2": {
+    "uuid": "45c0fe59-c440-4187-b20a-db196aa9e1c1",
+    "title": "test2",
+    "words": 15,
+    "chars": 80,
+    "time": 1761915357
+  },
+  "C:\\Users\\Robbo\\test3": {
+    "uuid": "ddfcd9ef-ab8f-4781-9369-2a332587e945",
+    "title": "test3",
+    "words": 15,
+    "chars": 92,
+    "time": 1761923946
+  }
+}
